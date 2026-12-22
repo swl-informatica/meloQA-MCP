@@ -6382,6 +6382,10 @@
                       "type": "integer",
                       "nullable": true
                     },
+                    "isDefault": {
+                      "type": "boolean",
+                      "description": "True for the automatic \"Sem pasta\" folder, created on demand for cycles without a folder. It is read-only: only `order` can change, it cannot be deleted and cannot have subfolders."
+                    },
                     "project": {
                       "type": "object",
                       "properties": {
@@ -6406,10 +6410,6 @@
                         }
                       },
                       "nullable": true
-                    },
-                    "isDefault": {
-                      "type": "boolean",
-                      "description": "True for the automatic \"Sem pasta\" folder, created on demand for cycles without a folder. It is read-only: only `order` can change, it cannot be deleted and cannot have subfolders."
                     }
                   }
                 }
@@ -6477,6 +6477,10 @@
                       "type": "integer",
                       "nullable": true
                     },
+                    "isDefault": {
+                      "type": "boolean",
+                      "description": "True for the automatic \"Sem pasta\" folder, created on demand for cycles without a folder. It is read-only: only `order` can change, it cannot be deleted and cannot have subfolders."
+                    },
                     "project": {
                       "type": "object",
                       "properties": {
@@ -6501,10 +6505,6 @@
                         }
                       },
                       "nullable": true
-                    },
-                    "isDefault": {
-                      "type": "boolean",
-                      "description": "True for the automatic \"Sem pasta\" folder, created on demand for cycles without a folder. It is read-only: only `order` can change, it cannot be deleted and cannot have subfolders."
                     }
                   }
                 }
@@ -6642,6 +6642,10 @@
                             "type": "integer",
                             "nullable": true
                           },
+                          "isDefault": {
+                            "type": "boolean",
+                            "description": "True for the automatic \"Sem pasta\" folder, created on demand for cycles without a folder. It is read-only: only `order` can change, it cannot be deleted and cannot have subfolders."
+                          },
                           "project": {
                             "type": "object",
                             "properties": {
@@ -6666,10 +6670,6 @@
                               }
                             },
                             "nullable": true
-                          },
-                          "isDefault": {
-                            "type": "boolean",
-                            "description": "True for the automatic \"Sem pasta\" folder, created on demand for cycles without a folder. It is read-only: only `order` can change, it cannot be deleted and cannot have subfolders."
                           }
                         }
                       }
@@ -6747,6 +6747,10 @@
                       "type": "integer",
                       "nullable": true
                     },
+                    "isDefault": {
+                      "type": "boolean",
+                      "description": "True for the automatic \"Sem pasta\" folder, created on demand for cycles without a folder. It is read-only: only `order` can change, it cannot be deleted and cannot have subfolders."
+                    },
                     "project": {
                       "type": "object",
                       "properties": {
@@ -6771,10 +6775,6 @@
                         }
                       },
                       "nullable": true
-                    },
-                    "isDefault": {
-                      "type": "boolean",
-                      "description": "True for the automatic \"Sem pasta\" folder, created on demand for cycles without a folder. It is read-only: only `order` can change, it cannot be deleted and cannot have subfolders."
                     }
                   }
                 }
@@ -11353,7 +11353,8 @@
                   },
                   "folderId": {
                     "type": "string",
-                    "format": "uuid"
+                    "format": "uuid",
+                    "description": "Defaults to the project's root bug folder when omitted."
                   }
                 }
               }

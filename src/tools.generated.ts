@@ -407,7 +407,8 @@ export const tools: ToolDef[] = [
         },
         "folderId": {
           "type": "string",
-          "format": "uuid"
+          "format": "uuid",
+          "description": "Defaults to the project's root bug folder when omitted."
         }
       },
       "additionalProperties": false,

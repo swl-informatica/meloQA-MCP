@@ -48,7 +48,7 @@ Add an entry to your MCP config (`~/Library/Application Support/Claude/claude_de
 }
 ```
 
-Restart the client. The `meloqa` server should appear with one tool per v1 endpoint (96 as of 0.3.0).
+Restart the client. The `meloqa` server should appear with one tool per v1 endpoint (96 as of 0.3.1).
 
 ## Environment variables
 
