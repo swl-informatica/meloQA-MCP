@@ -6406,6 +6406,10 @@
                         }
                       },
                       "nullable": true
+                    },
+                    "isDefault": {
+                      "type": "boolean",
+                      "description": "True for the automatic \"Sem pasta\" folder, created on demand for cycles without a folder. It is read-only: only `order` can change, it cannot be deleted and cannot have subfolders."
                     }
                   }
                 }
@@ -6497,6 +6501,10 @@
                         }
                       },
                       "nullable": true
+                    },
+                    "isDefault": {
+                      "type": "boolean",
+                      "description": "True for the automatic \"Sem pasta\" folder, created on demand for cycles without a folder. It is read-only: only `order` can change, it cannot be deleted and cannot have subfolders."
                     }
                   }
                 }
@@ -6658,6 +6666,10 @@
                               }
                             },
                             "nullable": true
+                          },
+                          "isDefault": {
+                            "type": "boolean",
+                            "description": "True for the automatic \"Sem pasta\" folder, created on demand for cycles without a folder. It is read-only: only `order` can change, it cannot be deleted and cannot have subfolders."
                           }
                         }
                       }
@@ -6759,6 +6771,10 @@
                         }
                       },
                       "nullable": true
+                    },
+                    "isDefault": {
+                      "type": "boolean",
+                      "description": "True for the automatic \"Sem pasta\" folder, created on demand for cycles without a folder. It is read-only: only `order` can change, it cannot be deleted and cannot have subfolders."
                     }
                   }
                 }
@@ -6886,7 +6902,8 @@
                       "type": "string",
                       "enum": [
                         "MANY",
-                        "ONE"
+                        "UNIQUE",
+                        "AUTOMATION"
                       ]
                     },
                     "observations": {
@@ -7054,7 +7071,8 @@
                       "type": "string",
                       "enum": [
                         "MANY",
-                        "ONE"
+                        "UNIQUE",
+                        "AUTOMATION"
                       ]
                     },
                     "observations": {
@@ -7164,7 +7182,8 @@
                   "folderId": {
                     "type": "string",
                     "format": "uuid",
-                    "nullable": true
+                    "nullable": true,
+                    "description": "null moves the cycle to the project's automatic \"Sem pasta\" folder."
                   },
                   "startAt": {
                     "type": "string",
@@ -7180,7 +7199,7 @@
                     "type": "string",
                     "enum": [
                       "MANY",
-                      "ONE"
+                      "UNIQUE"
                     ]
                   },
                   "observations": {
@@ -7318,7 +7337,8 @@
                             "type": "string",
                             "enum": [
                               "MANY",
-                              "ONE"
+                              "UNIQUE",
+                              "AUTOMATION"
                             ]
                           },
                           "observations": {
@@ -7497,7 +7517,8 @@
                       "type": "string",
                       "enum": [
                         "MANY",
-                        "ONE"
+                        "UNIQUE",
+                        "AUTOMATION"
                       ]
                     },
                     "observations": {
@@ -7603,7 +7624,8 @@
                   },
                   "folderId": {
                     "type": "string",
-                    "format": "uuid"
+                    "format": "uuid",
+                    "description": "Optional. When omitted, the cycle goes to the project's automatic \"Sem pasta\" folder (created on demand)."
                   },
                   "startAt": {
                     "type": "string",
@@ -7617,7 +7639,7 @@
                     "type": "string",
                     "enum": [
                       "MANY",
-                      "ONE"
+                      "UNIQUE"
                     ]
                   },
                   "observations": {
