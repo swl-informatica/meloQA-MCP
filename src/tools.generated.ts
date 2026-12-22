@@ -786,7 +786,8 @@ export const tools: ToolDef[] = [
         },
         "folderId": {
           "type": "string",
-          "format": "uuid"
+          "format": "uuid",
+          "description": "Optional. When omitted, the cycle goes to the project's automatic \"Sem pasta\" folder (created on demand)."
         },
         "startAt": {
           "type": "string",
@@ -800,7 +801,7 @@ export const tools: ToolDef[] = [
           "type": "string",
           "enum": [
             "MANY",
-            "ONE"
+            "UNIQUE"
           ]
         },
         "observations": {
@@ -1016,7 +1017,8 @@ export const tools: ToolDef[] = [
             "string",
             "null"
           ],
-          "format": "uuid"
+          "format": "uuid",
+          "description": "null moves the cycle to the project's automatic \"Sem pasta\" folder."
         },
         "startAt": {
           "type": [
@@ -1036,7 +1038,7 @@ export const tools: ToolDef[] = [
           "type": "string",
           "enum": [
             "MANY",
-            "ONE"
+            "UNIQUE"
           ]
         },
         "observations": {
